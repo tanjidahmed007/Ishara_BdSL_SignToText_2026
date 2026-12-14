@@ -1,0 +1,9 @@
+numpy
+scikit-learn
+matplotlib
+pandas
+keras>=3.0
+tensorflow>=2.16
+opencv-python-headless
+# landmark extraction only (needs numpy<2; use a separate venv if needed):
+# mediapipe==0.10.21

@@ -1,0 +1,306 @@
+{
+ "A_no_model_no_samples": [
+  {
+   "img": "palm.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_big.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_dark.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_mirror.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_rot-10.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_rot12.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_zoom.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "rand_astronaut.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_chelsea.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_coffee.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_gradient.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_noise.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_rocket.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "vsign.jpg",
+   "shown": "দুই",
+   "msg": "Two (2) · built-in hand sign",
+   "sentence": "দুই।"
+  },
+  {
+   "img": "vsign_mirror.jpg",
+   "shown": "দুই",
+   "msg": "Two (2) · built-in hand sign",
+   "sentence": "দুই।"
+  },
+  {
+   "img": "vsign_rot12.jpg",
+   "shown": "দুই",
+   "msg": "Two (2) · built-in hand sign",
+   "sentence": "দুই।"
+  }
+ ],
+ "B_taught_palm_as_ma": [
+  {
+   "img": "palm.jpg",
+   "shown": "মা",
+   "msg": "Mother",
+   "sentence": "মা।"
+  },
+  {
+   "img": "palm_big.jpg",
+   "shown": "মা",
+   "msg": "Mother",
+   "sentence": "মা।"
+  },
+  {
+   "img": "palm_dark.jpg",
+   "shown": "মা",
+   "msg": "Mother",
+   "sentence": "মা।"
+  },
+  {
+   "img": "palm_mirror.jpg",
+   "shown": "মা",
+   "msg": "Mother",
+   "sentence": "মা।"
+  },
+  {
+   "img": "palm_rot-10.jpg",
+   "shown": "মা",
+   "msg": "Mother",
+   "sentence": "মা।"
+  },
+  {
+   "img": "palm_rot12.jpg",
+   "shown": "মা",
+   "msg": "Mother",
+   "sentence": "মা।"
+  },
+  {
+   "img": "palm_zoom.jpg",
+   "shown": "মা",
+   "msg": "Mother",
+   "sentence": "মা।"
+  },
+  {
+   "img": "rand_astronaut.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_chelsea.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_coffee.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_gradient.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_noise.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_rocket.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "vsign.jpg",
+   "shown": "দুই",
+   "msg": "Two (2) · built-in hand sign",
+   "sentence": "দুই।"
+  },
+  {
+   "img": "vsign_mirror.jpg",
+   "shown": "দুই",
+   "msg": "Two (2) · built-in hand sign",
+   "sentence": "দুই।"
+  },
+  {
+   "img": "vsign_rot12.jpg",
+   "shown": "দুই",
+   "msg": "Two (2) · built-in hand sign",
+   "sentence": "দুই।"
+  }
+ ],
+ "C_trained_model_no_samples": [
+  {
+   "img": "palm.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_big.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_dark.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_mirror.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_rot-10.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_rot12.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "palm_zoom.jpg",
+   "shown": "পাঁচ",
+   "msg": "Five (5) · built-in hand sign",
+   "sentence": "পাঁচ।"
+  },
+  {
+   "img": "rand_astronaut.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_chelsea.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_coffee.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_gradient.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_noise.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "rand_rocket.jpg",
+   "shown": "✋?",
+   "msg": "No hands found in this photo — keep the hand clear and well lit",
+   "sentence": "Recognised words appear here."
+  },
+  {
+   "img": "vsign.jpg",
+   "shown": "দুই",
+   "msg": "Two (2) · built-in hand sign",
+   "sentence": "দুই।"
+  },
+  {
+   "img": "vsign_mirror.jpg",
+   "shown": "দুই",
+   "msg": "Two (2) · built-in hand sign",
+   "sentence": "দুই।"
+  },
+  {
+   "img": "vsign_rot12.jpg",
+   "shown": "দুই",
+   "msg": "Two (2) · built-in hand sign",
+   "sentence": "দুই।"
+  }
+ ],
+ "teach_status": "মা: 1 photo sample(s) saved",
+ "model_status": "Trained model loaded (GRU, 60 words)",
+ "D_video_palm_with_model": {
+  "progress": "Reading frames 0%",
+  "shown": "দুই",
+  "msg": "Two (2) · built-in hand sign",
+  "sentence": "Recognised words appear here.",
+  "timeline": ""
+ },
+ "page_errors": []
+}

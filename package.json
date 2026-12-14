@@ -1,0 +1,14 @@
+{
+  "name": "ishara-bdsl-sign-to-text",
+  "version": "1.3.0",
+  "description": "Bangla Sign Language to Bangla and English text in the browser (MediaPipe + CNN/Bi-GRU)",
+  "private": true,
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node tests/parity.js tests/parity_cases.json tests/parity_model.json && node tests/handshape_test.js tests/palm_landmarks.json && node tests/handsign_test.js tests/hands_3d_landmarks.json && node tests/handsign_parity.js tests/handsign_parity_cases.json tests/handsign_test_model.json",
+    "train-handsign": "python pipeline/train_handsign.py --data"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

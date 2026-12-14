@@ -1,0 +1,23 @@
+{
+  "_note": "BdSL47 label numbers. Digits 37-46 and letters 00, 14, 26, 36 are confirmed from the BdSL47 paper. Other letter names are left empty on purpose: copy them from Table 2 of the paper (Data in Brief, doi:10.1016/j.dib.2023.109799) or the dataset's README. An empty name is shown as 'Letter sign NN'.",
+  "labels": [
+    {"n": 0, "bn": "অ", "en": "Letter A (অ)"},
+    {"n": 1, "bn": "", "en": ""}, {"n": 2, "bn": "", "en": ""}, {"n": 3, "bn": "", "en": ""}, {"n": 4, "bn": "", "en": ""},
+    {"n": 5, "bn": "", "en": ""}, {"n": 6, "bn": "", "en": ""}, {"n": 7, "bn": "", "en": ""}, {"n": 8, "bn": "", "en": ""},
+    {"n": 9, "bn": "", "en": ""}, {"n": 10, "bn": "", "en": ""}, {"n": 11, "bn": "", "en": ""}, {"n": 12, "bn": "", "en": ""},
+    {"n": 13, "bn": "", "en": ""},
+    {"n": 14, "bn": "চ", "en": "Letter Cha (চ)"},
+    {"n": 15, "bn": "", "en": ""}, {"n": 16, "bn": "", "en": ""}, {"n": 17, "bn": "", "en": ""}, {"n": 18, "bn": "", "en": ""},
+    {"n": 19, "bn": "", "en": ""}, {"n": 20, "bn": "", "en": ""}, {"n": 21, "bn": "", "en": ""}, {"n": 22, "bn": "", "en": ""},
+    {"n": 23, "bn": "", "en": ""}, {"n": 24, "bn": "", "en": ""}, {"n": 25, "bn": "", "en": ""},
+    {"n": 26, "bn": "দ", "en": "Letter Da (দ)"},
+    {"n": 27, "bn": "", "en": ""}, {"n": 28, "bn": "", "en": ""}, {"n": 29, "bn": "", "en": ""}, {"n": 30, "bn": "", "en": ""},
+    {"n": 31, "bn": "", "en": ""}, {"n": 32, "bn": "", "en": ""}, {"n": 33, "bn": "", "en": ""}, {"n": 34, "bn": "", "en": ""},
+    {"n": 35, "bn": "", "en": ""},
+    {"n": 36, "bn": "ঁ", "en": "Chandrabindu (ঁ)"},
+    {"n": 37, "bn": "০", "en": "Zero (0)"}, {"n": 38, "bn": "১", "en": "One (1)"}, {"n": 39, "bn": "২", "en": "Two (2)"},
+    {"n": 40, "bn": "৩", "en": "Three (3)"}, {"n": 41, "bn": "৪", "en": "Four (4)"}, {"n": 42, "bn": "৫", "en": "Five (5)"},
+    {"n": 43, "bn": "৬", "en": "Six (6)"}, {"n": 44, "bn": "৭", "en": "Seven (7)"}, {"n": 45, "bn": "৮", "en": "Eight (8)"},
+    {"n": 46, "bn": "৯", "en": "Nine (9)"}
+  ]
+}
